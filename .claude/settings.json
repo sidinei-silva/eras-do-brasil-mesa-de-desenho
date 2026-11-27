@@ -1,0 +1,6 @@
+{
+  "enabledPlugins": {
+    "sprites@anthropic-plugin-directory": false,
+    "spritecook@anthropic-plugin-directory": false
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "_nota": "Teste SpriteCook 2026-11-27. 1 job (2 variações), 24 créditos. Modelo gemini-nano-banana-2.1, pixel, 64x64 pedido, sem smart crop, fundo transparente.",
+  "job_id": "51a745e0-4ba9-4429-a107-8a9e9486f428",
+  "reference_upload": {"asset_id": "1863e3f0-1b4b-4d43-9ed1-820b7d7b583b", "label": "char_base_body_ref_sheet (v4)", "source": "references/characters/base_body/char_base_body_ref_sheet.png"},
+  "assets": [
+    {"asset_id": "66789ca5-28fd-41f0-aa8a-337c02265dee", "file": "raw/char_sertanejo_sc_a_ref.png", "sha12": "d5339ef1efcc", "label": "a (escolhida)"},
+    {"asset_id": "b0c6b240-8e58-4c6d-b0a8-cd9fb89bf718", "file": "raw/char_sertanejo_sc_b_ref.png", "sha12": "9452fc492cfd", "label": "b"}
+  ]
+}
