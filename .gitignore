@@ -20,3 +20,9 @@ Thumbs.db
 
 # Dump de crash
 core.*
+
+# Imagens de terceiros (ficam no disco, fora do git)
+references/style/**
+!references/style/**/
+!references/style/refs.txt
+!references/style/**/FONTE.txt

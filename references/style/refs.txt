@@ -1,0 +1,29 @@
+# Referências de traço para a skill pixel-art. SÓ PARA ESTUDO: nunca usar no jogo.
+# Formato: nome | url_da_pagina
+# O script baixa as imagens da página para references/style/<nome>/.
+# Linhas que começam com # são ignoradas.
+
+# Tutoriais do Slynyrd (Pixelblog) sobre top-down 3/4
+#slynyrd_20_top_down_tiles | https://www.slynyrd.com/blog/2019/8/27/pixelblog-20-top-down-tiles
+#slynyrd_21_top_down_objects | https://www.slynyrd.com/blog/2019/9/18/pixelblog-21-top-down-objects
+#slynyrd_22_top_down_characters | https://www.slynyrd.com/blog/2019/10/21/pixelblog-22-top-down-character-sprites
+#slynyrd_35_top_down_interiors | https://www.slynyrd.com/blog/2021/11/30/pixelblog-35-top-down-interiors
+#slynyrd_43_top_down_tiles_2 | https://www.slynyrd.com/blog/2023/3/26/pixelblog-43-top-down-tiles-part-2
+#slynyrd_45_walls_doors | https://www.slynyrd.com/blog/2023/7/21/pixelblog-45-bricks-walls-doors-and-more
+
+# Packs que o Sidinei achou com "cara de jogo" (cole a URL da página do itch.io)
+anokolisa_deserto | https://anokolisa.itch.io/pixel-crawler-desert
+sanctumpixel_deserto | https://sanctumpixel.itch.io/desert-top-down-pixel-art-tileset
+sanctumpixel_villager | https://sanctumpixel.itch.io/villager-peasant-top-down-pixel-art-character-assets
+sanctumpixel_blacksmith | https://sanctumpixel.itch.io/blacksmith-top-down-pixel-art-character-assets
+
+# Site do Dimraeth (todas as imagens do source: HTML + CSS + JS), baixadas à mão
+# dimraeth | https://dimraeth.com
+
+# Jogos de pixel art na linha de Sea of Stars: screenshots oficiais da Steam (baixadas à mão via API appdetails)
+# steam_sea_of_stars | https://store.steampowered.com/app/1244090
+# steam_chained_echoes | https://store.steampowered.com/app/1229240
+# steam_eastward | https://store.steampowered.com/app/977880
+# steam_crosscode | https://store.steampowered.com/app/368340
+# steam_moonlighter | https://store.steampowered.com/app/606150
+# steam_children_of_morta | https://store.steampowered.com/app/330020
