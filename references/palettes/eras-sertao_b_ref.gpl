@@ -1,0 +1,41 @@
+GIMP Palette
+Name: Eras sertao B (teste E10, ref)
+Columns: 6
+#
+# P1 = veio da P1 sem mudar | NOVA = cor nova | E6 = sobrenatural de teste (magenta, E6-B)
+ 26  21  21	P1 Contorno / tinta #1A1515
+ 42  24  20	P1 Pele #2A1814
+ 90  52  38	P1 Pele #5A3426
+140  82  54	P1 Pele #8C5236
+168 104  63	P1 Pele #A8683F
+211 154 108	P1 Pele #D39A6C
+227 178 136	P1 Pele #E3B288
+244 211 174	P1 Pele #F4D3AE
+ 59  66  56	NOVA caatinga escura #3B4238 - entra no lugar de #0E2125 (Mata)
+105 112  90	NOVA caatinga media #69705A - entra no lugar de #223C34 (Mata)
+ 61 122  60	P1 Mata #3D7A3C
+134 176  79	P1 Mata / UI sucesso #86B04F
+ 61  38  28	P1 Terra e madeira #3D261C
+124  90  58	P1 Terra e madeira #7C5A3A
+168 112  62	P1 Terra e madeira / telha (terracota) #A8703E
+184 153 118	P1 Terra e madeira #B89976
+216 182 122	P1 Palha e dourado velho #D8B67A
+240 226 182	P1 Palha / creme de papel / texto UI #F0E2B6
+ 38  38  47	P1 Pedra #26262F
+ 75  74  85	P1 Pedra #4B4A55
+123 120 128	P1 Pedra #7B7880
+179 172 162	P1 Pedra #B3ACA2
+ 14  34  54	P1 Agua #0E2236
+ 27  74 104	P1 Agua #1B4A68
+ 46 127 142	P1 Agua / UI energia #2E7F8E
+120 194 184	P1 Agua #78C2B8
+163 165 133	NOVA caatinga clara #A3A585 - entra no lugar de #3A4150 (Metal)
+158 125  82	NOVA ocre (chao) #9E7D52 - entra no lugar de #7F8896 (Metal)
+218 221 214	P1 Metal ; tambem branco de cal #DADDD6
+ 58  16  48	E6 sobrenatural E6-B magenta #3A1030
+156  36 112	E6 sobrenatural E6-B magenta #9C2470
+240  76 168	E6 sobrenatural E6-B magenta #F04CA8
+110  28  34	P1 Estado de UI #6E1C22
+201  64  46	P1 Estado de UI #C9402E
+242 193  78	P1 Estado de UI #F2C14E
+ 58 120 192	NOVA azul de ceu de sertao #3A78C0 - entra no lugar de #7E575E (Entardecer)
