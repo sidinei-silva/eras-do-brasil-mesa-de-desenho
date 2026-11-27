@@ -5,7 +5,7 @@ Repositório de arte do Eras do Brasil. Regras para qualquer IA aqui.
 ## Antes de tudo
 
 - A direção de arte é `../eras-do-brasil/docs/direcao-de-arte.md`. Leia antes de qualquer desenho. Se não achar, pare e pergunte.
-- Use só as cores da paleta P1 da direção de arte. O arquivo `palettes/eras-36.gpl` deve ter essas mesmas cores; se ele não existir ou estiver diferente da P1, avise antes de desenhar. Cor fora da paleta: pergunte antes.
+- Use só as cores da paleta oficial `references/palettes/eras-sertao_b2_ref.gpl` (P1 da direção de arte); se ela não existir, avise antes de desenhar. Cor fora da paleta: pergunte antes.
 - **Nenhuma IA roda `git add`, `git commit` ou `git push`.** Quem commita sou eu.
 
 ## Autoria (decidir: A, B ou C)
@@ -38,7 +38,7 @@ Repositório de arte do Eras do Brasil. Regras para qualquer IA aqui.
 - Tiles de 16 px.
 - Boneco com ~32 px de altura, cabeça com ~25–30% da altura (proporção adulta, nada de chibi).
 - Quadro do boneco de 64×64, pivô nos pés (x=32, y=56), igual em todos os quadros e direções.
-- 4 direções (3 desenhadas + espelho). Até 8 cores por personagem.
+- 4 direções (3 desenhadas + espelho). Até 16 cores por personagem.
 - Luz de cima à esquerda; quanto mais embaixo e à direita, mais escuro.
 - Contorno preto (`#1A1515`) em boneco e item; cenário sem contorno.
 - Tier muda cor e acabamento, nunca tamanho nem silhueta.

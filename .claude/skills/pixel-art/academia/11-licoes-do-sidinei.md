@@ -39,3 +39,24 @@ Correções que o Sidinei fez nas peças entregues. Valem para toda peça nova. 
   nunca em triângulo.
 - Barrado: baixo e irregular; a borda de baixo também tem degraus, nunca
   reta de régua.
+
+## Boneco base
+- Pose neutra e simétrica: pés afastados na largura do quadril, braços
+  relaxados ao lado do corpo, com 1 px de vão até o tronco. Nada de mão
+  na cintura nem de peso num pé só. Assimetria só em detalhes pequenos
+  (cabelo, uma dobra).
+- Roupa segue o corpo; nunca pano solto e rígido (sem física, ele vira
+  papelão torto).
+- Sombra da roupa no mesmo matiz da roupa, mais escura; nunca cinza que
+  pareça outro material.
+- Contorno #1A1515 de 1 px. Por dentro, separe as partes com o tom mais
+  escuro da própria cor, não com preto.
+- Referências de personagem, em ordem: steam_sea_of_stars e dimraeth
+  (principais); depois chained_echoes, eastward e moonlighter.
+- 3–4 tons por slot: cabelo com mecha de luz; camisa com luz, base e
+  sombra.
+- Ombro arredondado em degraus, nunca quadrado; cotovelo sem dois
+  contornos pretos lado a lado.
+- Pele das mãos e dos pés com contraste de valor contra o chão, não só
+  pelo contorno.
+- Pé com volume (peito do pé e sola) e alpercata com tira legível.

@@ -39,7 +39,7 @@ Esta skill não substitui o `AGENTS.md` nem a direção de arte (`../eras-do-bra
 | Cerca | 1 tile de altura (a pessoa vê por cima) |
 | Pote, pilão, lenha | menos de 1 tile |
 
-Desenhe o objeto **ao lado do boneco de referência** (`references/characters/base_body_32/`) para conferir a escala.
+Confira a escala ao lado da casa aprovada (`references/environment/riacho_fundo/kit/casa_taipa/`) e do boneco base novo, quando existir.
 
 ## 3. Tile ou objeto?
 

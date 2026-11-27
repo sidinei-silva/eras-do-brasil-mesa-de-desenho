@@ -6,7 +6,7 @@
 2. **Proporção adulta** (regra do projeto): cabeça ~25–30% da altura. Cabeça grande demais faz parecer criança e deixa as construções "pequenas".
 3. **Contorno `#1A1515`** (regra do projeto) no boneco e no item. Pode usar o contorno colorido (tom mais escuro do material) **por dentro**, em dobras e separações.
 4. **Cada slot com cores só dele** (pele, roupa, cabelo, armadura, arma), para a troca de paleta funcionar.
-5. **Até 8–9 cores** por personagem.
+5. **Até 16 cores (3–4 tons por slot)** por personagem.
 6. **Leitura da arma:** pelo menos 2 px de espessura, um pouco exagerada (~1,3×), com contraste contra a roupa. Arma longa na diagonal lê melhor que encostada na vertical.
 7. **Luz de cima à esquerda,** igual ao cenário. Sombra elíptica no chão, 1 cor, sem transparência.
 8. **Rosto com o mínimo:** 2 olhos, às vezes boca. Expressão vem da pose.
