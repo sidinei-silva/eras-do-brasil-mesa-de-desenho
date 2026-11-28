@@ -60,3 +60,11 @@ Correções que o Sidinei fez nas peças entregues. Valem para toda peça nova. 
 - Pele das mãos e dos pés com contraste de valor contra o chão, não só
   pelo contorno.
 - Pé com volume (peito do pé e sola) e alpercata com tira legível.
+
+## Cutscene
+- Cada cena tem a luz, a hora e a cor que a história dela pede: cena aberta
+  tem céu e paisagem legíveis; cena fechada pode ser escura. Nada de copiar
+  a luz da lamparina para todas.
+- Vale para todas: direção de luz clara, contraste de valor, sombra com
+  intenção, personagens em silhueta ou contraluz quando ajudar.
+- Anéis de luz só em superfície plana (parede); em volume, a luz segue a forma.
