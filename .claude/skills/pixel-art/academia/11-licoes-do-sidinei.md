@@ -68,3 +68,9 @@ Correções que o Sidinei fez nas peças entregues. Valem para toda peça nova. 
 - Vale para todas: direção de luz clara, contraste de valor, sombra com
   intenção, personagens em silhueta ou contraluz quando ajudar.
 - Anéis de luz só em superfície plana (parede); em volume, a luz segue a forma.
+- Escolha de pose (cena 06, thumbnails de 27/11/2026):
+  - Velho com bengala segura com **uma** mão; duas mãos na bengala não convence.
+  - Pose que não se lê como pessoa (encolhido demais, "abutre", "saco") sai da lista.
+  - Braço tem de ler como braço: separado do corpo por um vão, com cotovelo.
+  - Inclinação de figura alta: pouca. Quem sussurra dobra o pescoço, não joga o corpo
+    nem o pescoço muito para a frente.

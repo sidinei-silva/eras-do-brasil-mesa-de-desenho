@@ -30,9 +30,14 @@ Este currículo junta os temas que aparecem nos cursos e livros mais citados de 
 | 09 | `09-cena-e-composicao.md` | Para montar zona e cena de teste |
 | 10 | `10-revisao-e-limpeza.md` | Sempre, no fim de cada ciclo |
 | 11 | `11-licoes-do-sidinei.md` | Sempre, antes de qualquer peça (correções do Sidinei sobre peças entregues) |
+| 12 | `12-figura-humana-e-pose.md` | Para qualquer figura humana: linha de ação, esqueleto, volumes, postura |
+| 13 | `13-silhueta-e-leitura.md` | Para testar se o boneco ou a dupla se lê só pela silhueta |
+| 14 | `14-personagem-em-cena.md` | Para personagem de cutscene: quadro separado ×2, depois redução e montagem na cena |
+| 99 | `99-biblioteca.md` | Leitura de apoio de todos os módulos (vários mestres por tema) |
 
 ## Ordem de estudo para a IA
 
 1. Antes da primeira peça da sessão: leia 01, 03 e 04 inteiros.
 2. Antes de cada peça: leia o módulo do tipo de peça (05, 06 ou 08) e o 07 para os materiais dela.
 3. Ao final de cada ciclo: passe o 10.
+4. Em qualquer módulo, use o 99 como leitura de apoio.

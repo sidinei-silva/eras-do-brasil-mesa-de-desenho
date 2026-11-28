@@ -29,3 +29,5 @@
 - Corpo retangular e simétrico (parece boneco de LEGO).
 - Arma de 1 px encostada no corpo.
 - Sombra do personagem com luz de lado diferente do cenário.
+
+Para figura humana, pose e silhueta, leia 12, 13 e 14.
