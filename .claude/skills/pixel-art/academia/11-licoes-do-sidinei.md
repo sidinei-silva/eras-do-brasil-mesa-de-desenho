@@ -74,3 +74,8 @@ Correções que o Sidinei fez nas peças entregues. Valem para toda peça nova. 
   - Braço tem de ler como braço: separado do corpo por um vão, com cotovelo.
   - Inclinação de figura alta: pouca. Quem sussurra dobra o pescoço, não joga o corpo
     nem o pescoço muito para a frente.
+- Cena 07, o golpe (28/11/2026):
+  - Momento de clímax pede plano fechado: personagem grande, ação no ponto de maior contraste.
+  - Personagem que já apareceu parte do desenho aprovado em outra cena, não de um novo.
+  - Magia ferindo matéria: a luz nasce no ponto de contato e apaga para longe dele; o objeto que
+    fere continua sendo do material dele.

@@ -12,10 +12,10 @@
 #slynyrd_45_walls_doors | https://www.slynyrd.com/blog/2023/7/21/pixelblog-45-bricks-walls-doors-and-more
 
 # Packs que o Sidinei achou com "cara de jogo" (cole a URL da página do itch.io)
-anokolisa_deserto | https://anokolisa.itch.io/pixel-crawler-desert
-sanctumpixel_deserto | https://sanctumpixel.itch.io/desert-top-down-pixel-art-tileset
-sanctumpixel_villager | https://sanctumpixel.itch.io/villager-peasant-top-down-pixel-art-character-assets
-sanctumpixel_blacksmith | https://sanctumpixel.itch.io/blacksmith-top-down-pixel-art-character-assets
+#anokolisa_deserto | https://anokolisa.itch.io/pixel-crawler-desert
+#sanctumpixel_deserto | https://sanctumpixel.itch.io/desert-top-down-pixel-art-tileset
+#sanctumpixel_villager | https://sanctumpixel.itch.io/villager-peasant-top-down-pixel-art-character-assets
+#sanctumpixel_blacksmith | https://sanctumpixel.itch.io/blacksmith-top-down-pixel-art-character-assets
 
 # Site do Dimraeth (todas as imagens do source: HTML + CSS + JS), baixadas à mão
 # dimraeth | https://dimraeth.com
@@ -27,3 +27,4 @@ sanctumpixel_blacksmith | https://sanctumpixel.itch.io/blacksmith-top-down-pixel
 # steam_crosscode | https://store.steampowered.com/app/368340
 # steam_moonlighter | https://store.steampowered.com/app/606150
 # steam_children_of_morta | https://store.steampowered.com/app/330020
+lair_of_leviathan | https://store.steampowered.com/app/2752020/Lair_of_the_Leviathan/
