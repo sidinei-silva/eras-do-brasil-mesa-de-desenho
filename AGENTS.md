@@ -6,7 +6,7 @@ Repositório de arte do Eras do Brasil. Regras para qualquer IA aqui.
 
 - A direção de arte é `../eras-do-brasil/docs/direcao-de-arte.md`. Leia antes de qualquer desenho. Se não achar, pare e pergunte.
 - Use só as cores da paleta oficial `references/palettes/eras-sertao_b2_ref.gpl` (P1 da direção de arte); se ela não existir, avise antes de desenhar. Cor fora da paleta: pergunte antes.
-- **Nenhuma IA roda `git add`, `git commit` ou `git push`.** Quem commita sou eu.
+- A IA pode rodar `git add`, `git commit` e `git push`. **Nunca** com `Co-Authored-By` do Claude (ou de qualquer IA) nem assinatura de IA na mensagem: a autoria é só do Sidinei.
 
 ## Autoria (decidir: A, B ou C)
 
