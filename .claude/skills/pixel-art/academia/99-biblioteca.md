@@ -62,11 +62,19 @@ escolha do Eras (direção de arte e módulo 11). Os links são para consulta; a
 - **Penusbmic:** os 12 princípios de animação aplicados ao pixel.
 - **Slynyrd (55):** animação top-down em 8 direções, mantendo a proporção entre as direções.
 
-### Cenário, cena e cutscene (módulos 05, 06, 09 e 14)
+### Cenário, cena e cutscene (módulos 05, 06, 09, 14, 15 e 16)
 - **Mark Ferrari:** cenas de fundo com luz e atmosfera fortes; animação por cor em vez de quadros.
 - **Sea of Stars:** enquadramento de cinema, movimento ambiente sutil (folhas, água, poeira), coerência de cor.
 - **Penusbmic (estudo de cena):** montar uma cena com uma "afirmação" clara, do tile ao conjunto.
 - **Slynyrd (top-down):** tiles, objetos, construções e interiores.
+- **Slynyrd (Pixelblog 62):** horizonte em faixas primeiro; longe = mais claro, menos saturado, puxado para o céu.
+- **FreeGameSprites:** sobreposição, perspectiva atmosférica, gradiente de detalhe (longe = 2 tons).
+- **Vampbyte / Etherington Brothers:** frente, meio e fundo; foco no meio; composição por silhuetas e diagonais.
+- **Estudos de urbanismo do sertão (Boqueirão do Curema):** capela e largo primeiro, uma rua, traçado irregular.
+- **Linguagem de cinema (Adobe, Videomaker, Vimeo, Descript):** aberto estabelece, médio conversa, fechado emociona;
+  câmera baixa = poder, alta = fragilidade; alternar tamanhos de plano dá ritmo.
+- **Slynyrd (Pixelblog 23 e 28):** parallax em pixel inteiro; várias camadas simples > poucas detalhadas.
+- **Kits modulares (Kenney, itch.io, 2dgameartguru):** peças que recombinam, ponto de apoio consistente.
 
 ## Quando os mestres divergem
 

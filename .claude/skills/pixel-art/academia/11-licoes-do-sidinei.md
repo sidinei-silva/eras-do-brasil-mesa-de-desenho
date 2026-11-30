@@ -79,3 +79,6 @@ Correções que o Sidinei fez nas peças entregues. Valem para toda peça nova. 
   - Personagem que já apareceu parte do desenho aprovado em outra cena, não de um novo.
   - Magia ferindo matéria: a luz nasce no ponto de contato e apaga para longe dele; o objeto que
     fere continua sendo do material dele.
+- Cena 08, o Rasgo (30/11/2026):
+  - Plano geral com encantados: as figuras-chave vêm para o primeiro plano (25–30 px); figura de 10–14 px só serve
+    para o povo de fundo.
